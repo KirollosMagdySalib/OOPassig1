@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\OOPassig1\bin\Debug\net8.0\OOPassig1.exe
+C:\Users\User\source\repos\OOPassig1\bin\Debug\net8.0\OOPassig1.deps.json
+C:\Users\User\source\repos\OOPassig1\bin\Debug\net8.0\OOPassig1.runtimeconfig.json
+C:\Users\User\source\repos\OOPassig1\bin\Debug\net8.0\OOPassig1.dll
+C:\Users\User\source\repos\OOPassig1\bin\Debug\net8.0\OOPassig1.pdb
+C:\Users\User\source\repos\OOPassig1\obj\Debug\net8.0\OOPassig1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\OOPassig1\obj\Debug\net8.0\OOPassig1.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\OOPassig1\obj\Debug\net8.0\OOPassig1.AssemblyInfo.cs
+C:\Users\User\source\repos\OOPassig1\obj\Debug\net8.0\OOPassig1.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\OOPassig1\obj\Debug\net8.0\OOPassig1.dll
+C:\Users\User\source\repos\OOPassig1\obj\Debug\net8.0\refint\OOPassig1.dll
+C:\Users\User\source\repos\OOPassig1\obj\Debug\net8.0\OOPassig1.pdb
+C:\Users\User\source\repos\OOPassig1\obj\Debug\net8.0\OOPassig1.genruntimeconfig.cache
+C:\Users\User\source\repos\OOPassig1\obj\Debug\net8.0\ref\OOPassig1.dll
